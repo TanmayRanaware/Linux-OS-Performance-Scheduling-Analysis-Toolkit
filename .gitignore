@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Compiled C++ executables
+workloads/cpu_workload
+workloads/memory_workload
+workloads/io_workload
+*.o
+*.a
+
+# Output files
+output/
+*.json
+*.csv
+*.txt
+!requirements.txt
+!README.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+

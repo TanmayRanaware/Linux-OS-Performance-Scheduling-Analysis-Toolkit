@@ -1,0 +1,7 @@
+# Python dependencies for Linux OS Performance & Scheduling Analysis Toolkit
+
+# No external dependencies required - uses only Python standard library
+# However, perf must be installed on the system for detailed metrics
+# Install perf with: sudo apt-get install linux-tools-generic (Ubuntu/Debian)
+#                    sudo yum install perf (RHEL/CentOS)
+
